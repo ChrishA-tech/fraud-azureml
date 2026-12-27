@@ -1,5 +1,8 @@
 # Fraud Detection on Azure Machine Learning
 
+> **Simulated data.** PaySim is a public simulator of mobile-money payments, not real customer transactions. Its balance
+> fields give fraud away, so read the scores as an upper bound.
+
 The PaySim fraud model from my [Databricks Fraud Lakehouse](https://github.com/ChrishA-tech/fraud-lakehouse), rebuilt
 on **Azure Machine Learning** end to end: a versioned **data asset**, a two-step **pipeline job** on a compute cluster
 that scales to zero, **MLflow** tracking, the **model registry**, and a real-time **managed online endpoint** serving
