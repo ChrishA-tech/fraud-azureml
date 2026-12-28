@@ -67,7 +67,7 @@ else
       cat /tmp/ws_err.txt; exit 1
     fi
   done
-  [ -n "$OK" ] || { echo "No allowed region worked. Paste this output to Claude."; exit 1; }
+  [ -n "$OK" ] || { echo "No allowed region worked. Check the region policy on your Azure subscription."; exit 1; }
 fi
 state_set LOCATION "$LOCATION"
 echo "Workspace region: $LOCATION"
